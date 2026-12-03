@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Zalman Elmaleh is a software engineer in New York. Explore his experience, freelance services, and selected projects."><meta name="theme-color" content="#f8f6f0"><meta property="og:title" content="Zalman Elmaleh | Software Engineer"><meta property="og:description" content="Zalman Elmaleh is a software engineer in New York. Explore his experience, freelance services, and selected projects."><link rel="icon" href="assets/ze.svg"><link rel="stylesheet" href="assets/portfolio.css"><title>Projects by engineering problem | Zalman Elmaleh</title><style>
+.page-title { font:400 clamp(44px,5vw,76px)/1 Letter,Georgia,serif; letter-spacing:-.045em; }
+.sechead {align-items:baseline; gap:16px}
+.sechead a,.action {color:var(--accent); font-weight:700; font-size:14px}
+.entry {border-top:1px solid var(--line); padding:20px 0; min-width:0}
+.entry h3 {font:400 clamp(23px,2.1vw,33px)/1.12 Letter,Georgia,serif; letter-spacing:-.025em; overflow-wrap:anywhere}
+.entry p {color:var(--text); line-height:1.5; max-width:57ch}
+.entry small {font:12px/1.5 var(--mono); color:var(--text)}
+.entry a:hover {color:var(--accent)}
+.entry h3,.entry p {margin:5px 0}
+.list .entry {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) 9em; align-items:center; gap:24px}
+.list .action {justify-self:end}
+@media(max-width:700px){.list .entry {display:block}.list .action {display:inline-block;margin-top:8px}}
+
+
+.themes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(20px,3vw,48px)}
+.cover {width:100%;aspect-ratio:2.4;object-fit:cover;margin-bottom:15px}
+.v0 .themes h2 {font-size:clamp(27px,2.6vw,40px);margin:18px 0;color:var(--accent)}
+.themes .action {display:inline-block;margin-top:10px}
+@media(max-width:820px){.themes {grid-template-columns:1fr;gap:36px}}
+
+</style></head>
+<body class="v0"><a class="skip" href="#work">Skip to projects</a><header><div class="nav"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">ze<span>.</span></span>Zalman Elmaleh</a><nav aria-label="Main"><a href="#work">Projects</a><a href="index.html#services">Services</a><a href="resume.html">Résumé</a><a class="navcontact" href="index.html#contact">Contact</a></nav></div></header>
+<main id="work" class="section"><div class="sechead"><h1 class="page-title">Projects</h1><a href="https://github.com/shner-elmo">GitHub profile ↗</a></div>
+<div class="themes"><section><h2>Market data</h2><article class="entry" data-kind="open">
+  <img class="cover" src="assets/backtester.webp" alt="Equity price chart with volume and technical indicators">
+  <div><span class="label">Open source</span><h3 style="margin:6px 0"><a href="backtester.html">backtester-rs</a></h3><small>Rust · Arrow · Parquet</small></div>
+  <p>Replay historical US equity prices in order with bounded memory.</p><a class="action" href="backtester.html" aria-label="Read case study for backtester-rs">Case study →</a>
+</article>
+<article class="entry" data-kind="open">
+  <img class="cover" src="assets/screener.png" alt="Example Python query selecting symbol and volume fields">
+  <div><span class="label">Open source</span><h3 style="margin:6px 0"><a href="https://github.com/shner-elmo/TradingView-Screener">tradingview-screener</a></h3><small>Python</small></div>
+  <p>Query market data with a SQL-like Python interface and automatically discover available fields.</p><a class="action" href="https://github.com/shner-elmo/TradingView-Screener" aria-label="View repository for tradingview-screener">Repository ↗</a>
+</article></section>
+<section><h2>Commerce &amp; support</h2><article class="entry" data-kind="professional">
+  <img class="cover" src="assets/packing.webp" alt="Insulated shipping box with four packed items">
+  <div><span class="label">Client project</span><h3 style="margin:6px 0"><a href="shipping.html">Cold-chain shipping for Shopify</a></h3><small>Go · Shopify · SQLite</small></div>
+  <p>Pack temperature-sensitive orders and quote carrier prices for an Italian food retailer.</p><a class="action" href="shipping.html" aria-label="Read case study for Cold-chain shipping for Shopify">Case study →</a>
+</article>
+<article class="entry" data-kind="professional">
+  <img class="cover" src="assets/api-latency.png" alt="Response time before and after caching, showing a reduction of nearly 70%">
+  <div><span class="label">Cevro AI</span><h3 style="margin:6px 0"><a href="api.html">Faster APIs for player support</a></h3><small>TypeScript · NestJS · PostgreSQL</small></div>
+  <p>Profiling and caching cut API response times by nearly 70%.</p><a class="action" href="api.html" aria-label="Read case study for Faster APIs for player support">Case study →</a>
+</article></section>
+<section><h2>Graphs &amp; text</h2><article class="entry" data-kind="professional">
+  <img class="cover" src="assets/graph.webp" alt="Category relationships branching through the Wikipedia recommendation graph">
+  <div><span class="label">Mondadori Group</span><h3 style="margin:6px 0"><a href="graph.html">Mapping Wikipedia for recommendations</a></h3><small>Python · Neo4j</small></div>
+  <p>Trace 6.2 billion category paths in under 2 GB of RAM to recommend related articles.</p><a class="action" href="graph.html" aria-label="Read case study for Mapping Wikipedia for recommendations">Case study →</a>
+</article>
+<article class="entry" data-kind="open">
+  <img class="cover" src="assets/flashtext.png" alt="The keywords café and Montréal highlighted in a sentence and extracted into a list">
+  <div><span class="label">Open source</span><h3 style="margin:6px 0"><a href="https://github.com/shner-elmo/flashtext2-rs">flashtext2</a></h3><small>Rust · Python</small></div>
+  <p>Extract and replace Unicode keywords with a Rust core and Python bindings.</p><a class="action" href="https://github.com/shner-elmo/flashtext2-rs" aria-label="View repository for flashtext2">Repository ↗</a>
+</article></section></div>
+</main><footer><a class="brand" href="index.html"><span class="logo" aria-hidden="true">ze<span>.</span></span>Zalman Elmaleh</a><span>New York, NY</span><nav aria-label="Professional links"><a href="https://github.com/shner-elmo">GitHub</a><a href="https://www.linkedin.com/in/zalman-elmaleh/">LinkedIn</a><a href="resume.html">Résumé</a></nav></footer></body></html>
