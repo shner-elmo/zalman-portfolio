@@ -1,0 +1,28 @@
+Mapping Wikipedia for recommendations | Zalman Elmaleh
+A production article recommendation graph built from millions of Wikipedia articles.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">All projects</a>
+<div class="detailhead">
+<span class="label">Mondadori Group</span>
+<h1>Mapping Wikipedia for recommendations</h1>
+<p>My pipeline traced 6.2 billion category paths in under 2 GB of RAM to recommend related articles.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<div class="art tree">
+<img src="../assets/projects/graph.webp" alt="Branching schematic of category relationships in the recommendation graph" width="1000" height="470">
+</div>
+<small>Python · Neo4j · Data engineering</small>
+</aside>
+<article>
+<h2>The problem</h2>
+<p>The recommendation system needed a named-entity dataset linking articles to categories. The input spanned roughly two million Wikipedia articles and 450,000 categories.</p>
+<h2>What I built</h2>
+<p>I built and maintained both the Python pipeline and the Neo4j graph. The graph links named entities to Wikipedia categories so articles can be related through shared topics. The pipeline traversed category paths and assembled the entity dataset within a tight memory budget.</p>
+<h2>Result</h2>
+<p>The pipeline processed 6.2 billion category paths using under 2 GB of RAM. The graph powered a production system that recommended articles to readers.</p>
+<a class="btn primary" href="index.html#contact">Discuss a data pipeline</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="tradingview-screener.html">Next project · tradingview-screener →</a>
+</main>

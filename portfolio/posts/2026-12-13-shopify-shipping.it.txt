@@ -1,0 +1,24 @@
+Perché su Shopify calcolo l’imballaggio prima della tariffa
+Due ordini dello stesso peso possono avere costi di spedizione diversi. Ecco come ho tradotto le regole della catena del freddo in preventivi per un negozio alimentare italiano.
+
+Immaginiamo due clienti che ordinano due chili di prodotti ciascuno. Il primo compra pasta secca, il secondo formaggio fresco. Per il formaggio servono un contenitore isotermico e del refrigerante. Al ritiro, i due colli hanno pesi e ingombri diversi.
+
+Questa differenza ha determinato l’ordine delle operazioni nel servizio in Go che ho sviluppato per un negozio Shopify. Per applicare il tariffario devo prima sapere che cosa il magazzino consegnerà al corriere.
+
+## Partire dalla scatola
+
+Considero la destinazione, il calendario delle partenze e le temperature richieste. Questi vincoli restringono la scelta dei servizi. Poi calcolo quali prodotti possono viaggiare insieme, quanto spazio occupa il refrigerante e se il collo rientra nei limiti del corriere.
+
+Prendiamo un esempio ipotetico con un limite di 5 kg. Un ordine da 4,8 kg sembra rientrarci. Con 400 g di imballaggio il collo arriva a 5,2 kg. Prima di proporre quel servizio devo rivedere la disposizione dei prodotti.
+
+## Trasformare un esempio in un test
+
+Ho esaminato con il negoziante alcuni ordini rappresentativi e li ho trasformati in test di regressione. Per ogni soglia di peso verifico tre casi. Uno appena sotto, uno esattamente sulla soglia e uno appena sopra. Il caso intermedio chiarisce un dettaglio facile da trascurare. La tariffa più economica include il peso limite?
+
+Uso grammi per il peso e centesimi per i prezzi. Per i supplementi percentuali definisco il momento esatto dell’arrotondamento. Così posso confrontare il risultato con quello del negoziante al centesimo.
+
+## Ricostruire il preventivo
+
+Tra il checkout e una richiesta di assistenza il tariffario può cambiare. Ricalcolare l’ordine di ieri con i prezzi di oggi rischia di dare una risposta corretta alla domanda sbagliata. Con lo storico delle tariffe e i dati del preventivo posso ricostruire la cifra mostrata al cliente.
+
+Quando un negozio ha regole complesse, di solito chiedo qual è stato l’ultimo ordine che il magazzino ha dovuto reimballare a mano. Spesso è il primo test che vale la pena scrivere.

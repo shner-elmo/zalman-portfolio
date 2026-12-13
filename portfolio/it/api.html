@@ -1,0 +1,26 @@
+API più veloci per l’assistenza ai giocatori | Zalman Elmaleh
+Come ho ridotto di quasi il 70% i tempi di risposta delle API di una piattaforma di assistenza ai giocatori.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">Tutti i progetti</a>
+<div class="detailhead">
+<span class="label">Cevro AI</span>
+<h1>API più veloci per l’assistenza ai giocatori</h1>
+<p>In un team di tre sviluppatori ho analizzato le richieste lente e introdotto una cache. I tempi di risposta delle API sono scesi di quasi il 70%.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<img class="project-image" src="../assets/projects/api-latency.png" alt="Tempi di risposta prima e dopo la cache, con una riduzione di quasi il 70%" width="720" height="300">
+<small>TypeScript · NestJS · PostgreSQL</small>
+</aside>
+<article>
+<h2>Il problema</h2>
+<p>Durante una conversazione gli operatori dovevano recuperare più volte i dati degli account. Le query aumentavano la latenza e i dati salvati a ogni passaggio continuavano a crescere.</p>
+<h2>La soluzione</h2>
+<p>Ho individuato i passaggi più lenti, messo in cache i risultati delle query e archiviato su S3 in formato Parquet lo stato delle conversazioni meno recenti. Ho aggiunto log per seguire il comportamento degli agenti in produzione.</p>
+<h2>Risultato</h2>
+<p>I tempi di risposta sono diminuiti di quasi il 70%. L’archiviazione ha limitato la crescita dei database operativi mantenendo lo storico disponibile per le analisi.</p>
+<a class="btn primary" href="index.html#contact">Parliamo delle tue API</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="shipping.html">Prossimo progetto · Spedizioni con Shopify →</a>
+</main>

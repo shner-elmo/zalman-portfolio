@@ -1,0 +1,84 @@
+#work{border-top:var(--line)}
+#work .sechead{padding:clamp(42px,5vw,80px) 0}
+.plate,#contact{
+  margin-inline:calc(50% - 50vw);
+  padding-inline:calc(50vw - 50%);
+  position:relative;
+  isolation:isolate;
+  overflow:clip;
+}
+.plate{
+  display:grid;
+  align-items:center;
+  grid-template-columns:40% 60%;
+  padding-block:30px;
+  border-top:1px solid #ffffff20;
+  background:radial-gradient(ellipse at 74% 50%,var(--light),transparent 58%),var(--ground);
+}
+.graph{--light:#432889;--ground:#0d0c21}
+.replay{
+  --light:#08445e;--ground:#06131f;
+  grid-template-columns:60% 40%;
+  background-position:center;
+  background-image:radial-gradient(ellipse at 29% 50%,var(--light),transparent 60%);
+}
+.replay img{grid-area:1/1;translate:-6%}
+.logistics{--light:#242d82;--ground:#100d29}
+.plate:before{
+  content:'';position:absolute;inset:0;z-index:-1;opacity:.36;
+  background-image:radial-gradient(#b5d4ff 1px,transparent 1px),radial-gradient(#9bafff 1px,transparent 1px);
+  background-size:103px 113px,167px 199px;
+  mask-image:linear-gradient(90deg, transparent 34%, black);
+}
+.plate img{width:100%;pointer-events:none;margin:0;border-radius:0}
+.plate>div{padding-block:32px}
+.plate h3{font-size:clamp(44px,5.2vw,78px);margin:.34em 0}
+.plate a:after{position:absolute;content:'';inset:0}
+.plate p,#experience p,#services p,#contact p{font-size:clamp(16px,1.3vw,20px);color:#c3c8dc;max-width:46ch}
+#work small,.tools,#experience small{font:13px/1.5 Plex,monospace;letter-spacing:.06em;text-transform:uppercase}
+.tools{display:block;color:#c5ccfa;text-transform:none}
+.read{display:inline-block;margin-top:36px;border-bottom:1px solid var(--accent);padding-bottom:4px;color:var(--accent)}
+.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:72px 0}
+.catalog h3{margin-top:24px;font-size:clamp(24px,2.1vw,34px)}
+.catalog p{max-width:36ch}
+#experience{display:grid;grid-template-columns:45% 55%}
+#experience h2{margin-bottom:24px}
+#experience ol{margin:0;list-style:none;padding:0}
+#experience li{position:relative;padding:0 0 48px 42px;border-left:1px solid #544593}
+#experience li:last-child{padding-bottom:0;border-color:transparent}
+#experience li:before{content:'';position:absolute;top:6px;left:-7px;width:13px;height:13px;background:#997cff;border-radius:50%;box-shadow:0 0 0 8px #a075fc13,0 0 23px #8459ff}
+#experience li:first-child:before{background:var(--accent);box-shadow:0 0 0 8px #64eaff18,0 0 24px #6affff}
+#experience h3{margin:12px 0;font-size:clamp(32px,3vw,48px)}
+#experience strong{font-weight:400;color:#e6e5ff}
+#experience p{margin-bottom:0}
+#services h2{margin-bottom:52px}
+#services a{display:grid;grid-template-columns:7% 35% 1fr auto;gap:4%;align-items:center;border-top:var(--line);padding:24px 0}
+#services a:after{content:'↗';font-size:28px}
+#services svg{width:85%;stroke:var(--accent);stroke-width:2;fill:none}
+#services a:nth-of-type(2) svg{stroke:#aa90ff}
+#services a:hover svg{filter:drop-shadow(0 0 10px #81d5ff)}
+#contact{background:radial-gradient(ellipse at 2% 105%,#17345c,transparent 60%),#0b0b1a;padding-block:clamp(72px,9vw,140px)}
+#contact:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(ellipse at 0% 160%,transparent 0 16px,#77a9ff66 17px,transparent 18px);mask-image:linear-gradient(25deg,black,transparent 42%)}
+#contact h2{font-size:clamp(48px,6.4vw,100px)}
+#contact input,#contact textarea{padding:12px 0;border:0;border-bottom:1px solid #676780;background:none;border-radius:0}
+#contact label{color:#c4cce6}
+#contact button:after{content:'↗'}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .plate img{transition:scale .6s}
+  .plate:hover img{scale:1.045}
+}
+@media(max-width:800px){
+  .plate,.catalog,#experience{grid-template-columns:100%;gap:0}
+  .plate img{grid-area:1/1;translate:none;max-width:545px;justify-self:center}
+  .plate>div{padding-top:12px}
+  .plate p{max-width:55ch}
+  .catalog{padding:20px 0}
+  .catalog a{padding:28px 0}
+  .catalog a+a{border-top:var(--line)}
+  .catalog h3{margin-top:12px}
+  #experience ol{margin:48px 0 0 8px}
+  #experience li{padding-left:28px}
+  #services a{grid-template-columns:44px 1fr auto;gap:12px}
+  #services p{grid-area:2/2/3/4;margin:0}
+  #services a:after{grid-area:1/3}
+}

@@ -1,0 +1,28 @@
+Consigliare articoli con Wikipedia | Zalman Elmaleh
+Un grafo costruito a partire da milioni di articoli di Wikipedia per suggerire letture correlate.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">Tutti i progetti</a>
+<div class="detailhead">
+<span class="label">Mondadori Group</span>
+<h1>Consigliare articoli con Wikipedia</h1>
+<p>Per consigliare articoli correlati ho esplorato 6,2 miliardi di percorsi tra categorie usando meno di 2 GB di RAM.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<div class="art tree">
+<img src="../assets/projects/graph.webp" alt="Relazioni tra categorie nel grafo di raccomandazione" width="1000" height="470">
+</div>
+<small>Python · Neo4j · Ingegneria dei dati</small>
+</aside>
+<article>
+<h2>Il problema</h2>
+<p>Il sistema richiedeva un dataset di entità nominate che collegasse gli articoli alle categorie. I dati di partenza comprendevano circa due milioni di articoli di Wikipedia e 450.000 categorie.</p>
+<h2>La soluzione</h2>
+<p>Ho sviluppato e gestito la pipeline Python e il grafo Neo4j. La pipeline ha attraversato le categorie per associare a ciascuna entità i suoi argomenti e collegare gli articoli che li condividono.</p>
+<h2>Risultato</h2>
+<p>La pipeline ha elaborato 6,2 miliardi di percorsi con meno di 2 GB di RAM. Il sistema in produzione ha usato il grafo per suggerire ai lettori altri articoli pertinenti.</p>
+<a class="btn primary" href="index.html#contact">Parliamo della tua pipeline</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="tradingview-screener.html">Prossimo progetto · tradingview-screener →</a>
+</main>

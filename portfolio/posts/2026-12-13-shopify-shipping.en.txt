@@ -1,0 +1,24 @@
+Why I pack a Shopify order before pricing it
+Two orders with the same weight can cost different amounts to ship. Here’s how I turned cold-chain packing rules into checkout quotes for an Italian food retailer.
+
+Imagine two customers each ordering two kilos of food. One buys dry pasta. The other buys fresh cheese. The cheese needs an insulated box and coolant. By the time the courier picks it up, the two parcels weigh different amounts and take up different space.
+
+That distinction shaped the order of operations in the Go service I built for a Shopify store. A carrier tariff is useful only once I know what the warehouse will actually hand to the driver.
+
+## Start with the box
+
+I start with the destination, dispatch calendar and temperature requirements. Those constraints narrow down the shipping options. Next I work out which items fit together, how much room the coolant takes up and whether a parcel exceeds the carrier’s limits.
+
+Consider a hypothetical box with a 5 kg limit. An order weighing 4.8 kg looks safe. Add 400 g of packaging and the parcel weighs 5.2 kg. The packing plan needs to change before I can quote that service.
+
+## Turn a worked example into a test
+
+I worked through representative orders with the merchant and used those examples as regression tests. For a weight threshold, I want cases just below it, exactly on it and just above it. The middle case catches a surprisingly easy mistake. Does the cheaper rate include the boundary?
+
+I store weight in grams and prices in cents. When a surcharge is a percentage, the calculation has an explicit rounding step. That lets me compare the result with the merchant’s calculation down to the cent.
+
+## Keep the quote reproducible
+
+A tariff can change between checkout and a support call. Repricing yesterday’s order with today’s rates can produce a perfectly valid answer to the wrong question. Keeping a history of tariff versions and replayable quote records means I can explain the price the customer saw.
+
+For a store with complex shipping rules, my first question is usually about the last order someone had to repack by hand. That order is often the best first test.

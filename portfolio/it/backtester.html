@@ -1,0 +1,22 @@
+Simulare il mercato azionario con Rust | Zalman Elmaleh
+Codice e benchmark di un motore in Rust e Arrow per elaborare dati di mercato.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">Tutti i progetti</a>
+<div class="detailhead">
+<span class="label">Open source / Rust · Arrow · Parquet</span>
+<h1>Simulare il mercato azionario con Rust</h1>
+<p>Ho creato backtester-rs per riprodurre le quotazioni storiche in ordine cronologico limitando l’uso della memoria. In una lettura a freddo su NVMe ha elaborato 1,835 miliardi di barre in 79–83 secondi con la strategia disattivata.</p>
+</div>
+<img class="widechart" src="../assets/projects/backtester.webp" alt="Grafico dei dati di AAPL nell’interfaccia del progetto" width="1450" height="816">
+<div class="articletext">
+<h2>Dove si concentra il lavoro</h2>
+<p>La strategia deve ricevere le barre in ordine. Ho selezionato solo le colonne necessarie e filtrato i simboli prima del caricamento. Ho sovrapposto lettura e decodifica su thread in background, limitato la capacità dei canali e usato identificativi numerici per i titoli.</p>
+<h2>Il benchmark di riferimento</h2>
+<p>La lettura a freddo di 1,835 miliardi di barre ha richiesto 79–83 secondi su NVMe e circa 142 su SATA. Il benchmark isola il caricamento dei dati. Una strategia attiva aggiunge altro lavoro.</p>
+<div class="acts">
+<a class="btn primary" href="https://github.com/shner-elmo/backtester-rs">Codice sorgente</a>
+<a class="btn quiet" href="https://github.com/shner-elmo/backtester-rs/blob/master/docs/backtesting.md#performance">Dettagli del benchmark</a>
+</div>
+</div>
+<a class="btn" style="margin-top:4rem" href="graph.html">Prossimo progetto · Raccomandazioni con Wikipedia →</a>
+</main>

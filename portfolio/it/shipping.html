@@ -1,0 +1,28 @@
+Spedizioni a temperatura controllata su Shopify | Zalman Elmaleh
+Un sistema per imballare prodotti alimentari e calcolare le tariffe dei corrieri al checkout di Shopify.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">Tutti i progetti</a>
+<div class="detailhead">
+<span class="label">Progetto per un cliente</span>
+<h1>Spedizioni a temperatura controllata su Shopify</h1>
+<p>Per un rivenditore alimentare italiano ho sviluppato un servizio in Go che pianifica l’imballaggio dei prodotti deperibili e calcola il costo di spedizione.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<div class="art packing">
+<img src="shipping.svg" width="936" height="744" decoding="async" alt="Pallet con tre scatole per prodotti a temperatura ambiente, freschi e surgelati, rispettivamente con zero, una e tre piastre refrigeranti">
+</div>
+<small>Go · Shopify · SQLite</small>
+</aside>
+<article>
+<h2>Il problema</h2>
+<p>Il negozio doveva mostrare costi di spedizione coerenti con il modo in cui i prodotti sarebbero stati imballati. I dati del sistema di spedizione dovevano inoltre rimanere sincronizzati con il catalogo Shopify.</p>
+<h2>La soluzione</h2>
+<p>Ho tradotto i fogli di calcolo dei corrieri e le regole di imballaggio del negozio in un motore tariffario in Go. Ho trasformato esempi di calcolo in test di regressione per controllare i preventivi al centesimo. Ho progettato l’architettura, collegato Shopify tramite OAuth e sincronizzato il catalogo con SQLite.</p>
+<h2>Risultato</h2>
+<p>Il negozio può importare tariffe, rivedere gli ordini e modificare gli imballaggi in un unico sistema. Ogni preventivo è riproducibile. Ho automatizzato anche i rilasci su Linux, con controlli di integrità e ripristino della versione precedente in caso di errore.</p>
+<a class="btn primary" href="index.html#contact">Parliamo del tuo negozio</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="backtester.html">Prossimo progetto · backtester-rs →</a>
+</main>

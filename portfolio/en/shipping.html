@@ -1,0 +1,28 @@
+Cold-chain shipping for Shopify | Zalman Elmaleh
+A shipping engine for an Italian food retailer, from cold-chain packing to carrier pricing.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">All projects</a>
+<div class="detailhead">
+<span class="label">Client project</span>
+<h1>Cold-chain shipping for Shopify</h1>
+<p>I built a Go service that packs temperature-sensitive orders and quotes carrier prices for an Italian food retailer.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<div class="art packing">
+<img src="shipping.svg" width="936" height="744" decoding="async" alt="Pallet with three cartons for ambient, fresh and frozen goods, with zero, one and three gel packs respectively">
+</div>
+<small>Go · Shopify · SQLite</small>
+</aside>
+<article>
+<h2>The problem</h2>
+<p>An Italian food retailer needed shipping quotes that reflected how temperature-sensitive products would actually be packed. The merchant also needed the shipping system to stay in sync with the Shopify catalog.</p>
+<h2>What I built</h2>
+<p>I turned carrier spreadsheets and the merchant’s packing rules into a Go pricing engine. Worked examples became regression tests so we could check a quote down to the cent. I owned the architecture, implemented the Go service, connected Shopify through OAuth, and built catalog synchronization around a SQLite data store.</p>
+<h2>Result</h2>
+<p>The retailer now has one system for importing tariffs, reviewing orders and adjusting packing decisions. Each quote can be replayed to explain the price. I built and tested the release tooling as well, including automated Linux deployments with health checks and rollback.</p>
+<a class="btn primary" href="index.html#contact">Discuss a commerce integration</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="backtester.html">Next project · backtester-rs →</a>
+</main>

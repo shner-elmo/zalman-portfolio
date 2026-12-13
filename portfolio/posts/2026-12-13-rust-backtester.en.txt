@@ -1,0 +1,22 @@
+What an 80-second Rust backtest benchmark actually measures
+My Rust engine read 1.835 billion US equity bars in 79–83 seconds. To understand that number, start with the one part of the simulation I switched off.
+
+I disabled the strategy. The engine still had to read Parquet files, decode the data and deliver the bars in order. Removing trading decisions gave me a way to measure the cost of feeding a strategy, independent of what it does with each bar.
+
+## Read less before adding threads
+
+A backtest that needs only a few columns should avoid decoding the others. I used Parquet column projection to select the fields the simulation needed. For runs restricted to particular stocks, I also pushed symbol filters into the reader.
+
+Inside the engine, integer IDs stand in for repeated ticker strings. The ticker is useful to a person reading a report. The replay loop mostly needs to know whether two observations refer to the same stock.
+
+## Put a limit on reading ahead
+
+Background threads can finish decoding out of order. The strategy still needs the next bar in time order. If a later chunk is ready first, it has to wait.
+
+I used bounded channels between the readers and the ordered consumer. When a channel fills, its producer waits. That limit keeps an eager reader from filling memory with results the simulation cannot use yet.
+
+## Compare like with like
+
+The cold scan took about 142 seconds on SATA and 79–83 seconds on NVMe. At 80 seconds, dividing 1.835 billion bars by elapsed time gives roughly 23 million bars per second.
+
+That figure describes the loading path on the reference setup. To estimate the runtime of a specific strategy, I would repeat the same run with its trading logic enabled and report both timings together.

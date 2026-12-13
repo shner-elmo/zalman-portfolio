@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zalman Elmaleh is a software engineer in New York. Explore his experience, freelance services, and selected projects.">
+<meta name="theme-color" content="#070810">
+<meta property="og:title" content="Zalman Elmaleh | Software Engineer">
+<meta property="og:description" content="Zalman Elmaleh is a software engineer in New York. Explore his experience, freelance services, and selected projects.">
+<link rel="icon" href="../assets/ze.svg">
+<link rel="stylesheet" href="../orbit/orbit.css">
+<link rel="stylesheet" href="atlas.css">
+<title>Zalman Elmaleh | Software Engineer</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="nav">
+<a class="brand" href="index.html">
+<svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+<ellipse cx="20" cy="20" rx="10" ry="20" transform="rotate(43 20 20)"/>
+<ellipse cx="20" cy="20" rx="10" ry="20" transform="rotate(-43 20 20)"/>
+<circle cx="20" cy="20" r="2" fill="currentColor"/>
+</svg>Zalman Elmaleh</a>
+<nav aria-label="Main">
+<a href="#work">Projects</a>
+<a href="index.html#experience">Experience</a>
+<a href="#services">Services</a>
+<a href="resume.html">Résumé</a>
+<a class="navcontact" href="index.html#contact">Contact ↗</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="hero-frame"><section class="hero">
+  <canvas aria-hidden="true" width="1440" height="1440">
+</canvas>
+  <div class="intro">
+    <p class="role">Software engineer</p>
+    <h1>Zalman<br>Elmaleh</h1>
+    <p>I build backend systems and data pipelines for analytics, commerce, and market data.</p>
+    <div class="acts">
+<a class="btn primary" href="#work">View projects <span>↓</span>
+</a>
+<a href="https://github.com/shner-elmo">GitHub ↗</a>
+</div>
+  </div>
+  <div class="base">
+    <span class="location">
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor">
+<circle cx="10" cy="10" r="9"/>
+<ellipse cx="10" cy="10" rx="4" ry="9"/>
+<path d="M1 10h18"/>
+</svg>New York, NY <time>
+</time>
+</span>
+    <div class="controls">
+<span id="shape" aria-live="polite">01 / Torus</span>
+<button aria-label="Previous sculpture" value="-1">←</button>
+<button aria-label="Next sculpture" value="1">→</button>
+</div>
+  </div>
+</section></div>
+<script defer src="../orbit/field.js">
+</script>
+<section id="work" aria-labelledby="work-title">
+  <div class="sechead">
+    <h2 id="work-title">Selected projects</h2>
+    <a href="https://github.com/shner-elmo">Explore GitHub ↗</a>
+  </div>
+  <article class="plate graph">
+    <div>
+      <small>01 / Mondadori Group</small>
+      <h3><a href="graph.html">Mapping Wikipedia</a></h3>
+      <p>I built a recommendation engine that connects articles through shared Wikipedia categories. My pipeline traced 6.2 billion paths using less than 2 GB of RAM.</p>
+      <span class="tools">Python · Neo4j</span>
+      <span class="read">Read case study ↗</span>
+    </div>
+    <img src="graph.webp" width="936" height="744" decoding="async" loading="lazy" alt="">
+  </article>
+  <article class="plate replay">
+    <div>
+      <small>02 / Open source</small>
+      <h3><a href="backtester.html">backtester-rs</a></h3>
+      <p>I built a Rust engine that replays historical US stock prices in order. With strategy logic disabled, it read 1.835 billion bars in 79–83 seconds from NVMe storage.</p>
+      <span class="tools">Rust · Arrow · Parquet</span>
+      <span class="read">Read case study ↗</span>
+    </div>
+    <img src="replay.webp" width="936" height="744" decoding="async" loading="lazy" alt="">
+  </article>
+  <article class="plate logistics">
+    <div>
+      <small>03 / Client project</small>
+      <h3><a href="shipping.html">Cold-chain shipping</a></h3>
+      <p>An Italian food retailer needed shipping quotes at checkout. I built a Shopify integration that fits temperature-sensitive items into insulated boxes and calculates carrier rates.</p>
+      <span class="tools">Go · Shopify · SQLite</span>
+      <span class="read">Read case study ↗</span>
+    </div>
+    <img src="logistics.webp" width="936" height="744" decoding="async" loading="lazy" alt="">
+  </article>
+  <div class="catalog">
+    <a href="api.html"><small>04 / Cevro AI</small><h3>Faster APIs for player support ↗</h3><p>Profiling and caching cut response times by nearly 70%.</p></a>
+    <a href="flashtext2.html"><small>05 / Open source</small><h3>flashtext2 ↗</h3><p>A Python library for multilingual keyword search and replacement, with a Rust core.</p></a>
+    <a href="tradingview-screener.html"><small>06 / Open source</small><h3>tradingview-screener ↗</h3><p>Query market data from Python with SQL-like syntax and automatic field discovery.</p></a>
+  </div>
+</section>
+<section class="section" id="experience">
+  <div><h2>Experience</h2><a class="back" href="resume.html">Full résumé</a></div>
+  <ol>
+    <li><small>Jan 2024 – Present</small><h3>Cevro AI</h3><strong>Backend &amp; Data Engineer</strong>
+      <p>I build TypeScript APIs for a player support platform and Python pipelines that turn conversations and events into product analytics.</p></li>
+    <li><small>Jan 2023 – Dec 2023</small><h3>Mondadori Group</h3><strong>Data Engineer</strong>
+      <p>I built an article recommendation system and dashboards that helped teams spot fast-growing creators across thousands of TikTok accounts.</p></li>
+    <li><small>Feb 2022 – Jan 2023</small><h3>Freelance</h3><strong>Python Developer</strong>
+      <p>I collected and cleaned web data using Scrapy, Selenium, and pandas. I also tutored clients in Python.</p></li>
+  </ol>
+</section>
+<section class="section" id="services">
+  <h2>Freelance services</h2>
+  <a href="#contact"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M24 18L3 40L24 62M56 18L77 40L56 62M47 8L33 72"/></svg><h3>Backend development</h3><p>I build APIs, connect third-party services, and track down slow queries.</p></a>
+  <a href="#contact"><svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="18" rx="29" ry="11"/><path d="M11 18V61A29 11 0 0 0 69 61V18M11 39A29 11 0 0 0 69 39"/></svg><h3>Data engineering</h3><p>I turn raw events, API feeds, and large files into datasets and dashboards.</p></a>
+  <a href="#contact"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 5L72 22V58L40 75L8 58V22ZM8 22L40 39L72 22M40 39V75M24 14L56 31V48"/></svg><h3>Commerce integrations</h3><p>I implement Shopify workflows, catalog sync, custom pricing, and shipping rules.</p></a>
+</section>
+<section id="contact">
+  <div>
+    <span class="label">Contact</span>
+    <h2>What are you building?</h2>
+    <p>Tell me about the project or role you have in mind.</p>
+  </div>
+<form class="inquiry-form" action="https://formspree.io/f/xrpkzqqe" method="post">
+  <label>Your email<input type="email" name="email" autocomplete="email" required>
+</label>
+  <label>Message<textarea name="message" rows="5" required>
+</textarea>
+</label>
+  <div hidden>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+</div>
+  <button class="btn primary" type="submit">Send message</button>
+</form>
+</section>
+</main>
+<footer>
+<a class="brand" href="index.html">
+<svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2">
+<ellipse cx="20" cy="20" rx="10" ry="20" transform="rotate(43 20 20)"/>
+<ellipse cx="20" cy="20" rx="10" ry="20" transform="rotate(-43 20 20)"/>
+<circle cx="20" cy="20" r="2" fill="currentColor"/>
+</svg>Zalman Elmaleh</a>
+<span>New York, NY</span>
+<nav aria-label="Professional links">
+<a href="https://github.com/shner-elmo">GitHub</a>
+<a href="https://www.linkedin.com/in/zalman-elmaleh/">LinkedIn</a>
+<a href="resume.html">Résumé</a>
+</nav>
+</footer>
+</body>
+</html>

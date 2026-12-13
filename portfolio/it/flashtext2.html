@@ -1,0 +1,26 @@
+flashtext2 | Zalman Elmaleh
+Una libreria Rust con interfaccia Python per cercare e sostituire parole chiave in più lingue.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">Tutti i progetti</a>
+<div class="detailhead">
+<span class="label">Open source</span>
+<h1>flashtext2</h1>
+<p>Una libreria Rust con interfaccia Python per cercare e sostituire parole chiave in testi multilingue.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<img class="project-image" src="../assets/projects/flashtext.png" alt="Parole chiave Unicode evidenziate in una frase ed estratte in un elenco" width="720" height="300">
+<small>Rust · PyO3 · Python</small>
+</aside>
+<article>
+<h2>Prefissi condivisi</h2>
+<p>In un albero dei prefissi le parole con le stesse lettere iniziali condividono parte del percorso. Per esempio, car e cart condividono i primi tre rami, mentre cat si separa dopo ca.</p>
+<h2>Ricerca multilingue</h2>
+<p>Ho usato le regole Unicode sui confini delle parole (UAX #29) e il case folding per trovare anche Maße quando si cerca MASSE.</p>
+<h2>Velocità di sostituzione</h2>
+<p>Nei benchmark del progetto la sostituzione in Rust è risultata fino a dieci volte più veloce rispetto a FlashText originale. I test usavano testi sintetici di circa 60.000 caratteri e dizionari con un massimo di 100.000 parole chiave.</p>
+<a class="btn primary" href="https://github.com/shner-elmo/flashtext2-rs">Codice su GitHub</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="api.html">Prossimo progetto · API per l’assistenza ai giocatori →</a>
+</main>

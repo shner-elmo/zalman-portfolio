@@ -1,0 +1,22 @@
+Che cosa misura un benchmark di 80 secondi in Rust
+Il mio motore in Rust ha letto 1,835 miliardi di barre azionarie statunitensi in 79–83 secondi. Per interpretare il dato bisogna sapere quale parte della simulazione ho disattivato.
+
+Ho disattivato la strategia. Il motore doveva comunque leggere i file Parquet, decodificare i dati e consegnare le barre in ordine. Escludendo le decisioni di compravendita ho potuto misurare il costo di alimentare la strategia, indipendentemente dal lavoro che svolge su ogni barra.
+
+## Leggere meno prima di aggiungere thread
+
+Se una simulazione usa solo alcune colonne, conviene evitare di decodificare le altre. Ho selezionato i campi necessari direttamente nel lettore Parquet. Per le simulazioni limitate ad alcuni titoli ho applicato anche i filtri sui simboli in fase di lettura.
+
+Nel motore uso identificativi numerici al posto dei simboli ripetuti. Il simbolo serve a chi legge un report. Durante la simulazione spesso basta sapere se due osservazioni riguardano lo stesso titolo.
+
+## Limitare la lettura anticipata
+
+I thread in background possono finire di decodificare i dati in ordine diverso da quello temporale. Alla strategia serve comunque la prossima barra in ordine cronologico. Se un blocco successivo è pronto prima, deve aspettare.
+
+Ho inserito canali a capacità limitata tra i lettori e il processo che riceve i dati in ordine. Quando un canale si riempie, il produttore aspetta. Così un lettore veloce evita di saturare la memoria con risultati che la simulazione non può ancora usare.
+
+## Confrontare misure equivalenti
+
+La lettura a freddo ha richiesto circa 142 secondi su SATA e 79–83 secondi su NVMe. Dividendo 1,835 miliardi di barre per 80 secondi si ottengono circa 23 milioni di barre al secondo.
+
+Questa cifra descrive il caricamento dei dati sulla configurazione di riferimento. Per stimare i tempi di una strategia specifica ripeterei la prova con la logica di compravendita attiva e riporterei entrambi i tempi.

@@ -1,0 +1,26 @@
+Faster APIs for player support | Zalman Elmaleh
+Nearly 70% lower API response times for a platform handling hundreds of thousands of player conversations.
+<main id="main" class="detail">
+<a class="back" href="index.html#work">All projects</a>
+<div class="detailhead">
+<span class="label">Cevro AI</span>
+<h1>Faster APIs for player support</h1>
+<p>I profiled slow requests and added caching on a three-person team. API response times fell by nearly 70%.</p>
+</div>
+<div class="detailgrid">
+<aside>
+<img class="project-image" src="../assets/projects/api-latency.png" alt="Response time before and after caching, showing a reduction of nearly 70%" width="720" height="300">
+<small>TypeScript · NestJS · PostgreSQL</small>
+</aside>
+<article>
+<h2>The problem</h2>
+<p>Support agents needed to retrieve account information during multi-turn conversations. Database requests added latency, and stored conversation checkpoints kept growing.</p>
+<h2>What I built</h2>
+<p>On a three-person engineering team, I profiled slow paths, cached database requests, and archived aged conversation state to S3 as Parquet. I also built logging to trace agent behavior in production.</p>
+<h2>Result</h2>
+<p>API response times fell by nearly 70%. Moving aged state out of the operational databases controlled checkpoint growth while keeping older data available for analysis.</p>
+<a class="btn primary" href="index.html#contact">Discuss an API performance project</a>
+</article>
+</div>
+<a class="btn" style="margin-top:4rem" href="shipping.html">Next project · Shopify shipping →</a>
+</main>
