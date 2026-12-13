@@ -3,8 +3,8 @@ import {fileURLToPath} from 'node:url'
 import assert from 'node:assert/strict'
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)))
-const out = '../dist/combined/'
-const base = new URL(process.env.SITE_URL || 'https://shner-elmo.github.io/zalman-portfolio/combined/')
+const out = '../dist/'
+const base = new URL(process.env.SITE_URL || 'https://shner-elmo.github.io/zalman-portfolio/')
 assert(base.protocol === 'https:' && base.href.endsWith('/') && !base.search && !base.hash)
 const read = path => readFileSync(path, 'utf8').replaceAll('\r\n','\n').trim()
 const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -98,9 +98,8 @@ ${alternates}
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:type" content="${file.startsWith('post-')?'article':'website'}">
-<link rel="icon" href="../assets/ze.svg">
-<link rel="stylesheet" href="../orbit/orbit.css">
-<link rel="stylesheet" href="combined.css">
+<link rel="icon" href="${root}assets/ze.svg">
+<link rel="stylesheet" href="${root}assets/portfolio.css">
 </head>
 <body>
 <a class="skip" href="#main">${it?'Vai al contenuto':'Skip to content'}</a>
@@ -129,7 +128,7 @@ ${brand}
 </body>
 </html>
 `
-  writeFileSync(out+path,it?html.replaceAll('src="../','src="../../').replace(/href="(\.\.\/(?:assets|orbit|zalman-elmaleh)|combined\.css)/g,'href="../$1'):html)
+  writeFileSync(out+path,html)
 }
 for(const lang of languages){
   for(const file of readdirSync(out+folder(lang))){

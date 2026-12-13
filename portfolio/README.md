@@ -15,8 +15,8 @@ Write the opening paragraph here.
 Write the next paragraph here.
 ```
 
-Run `node portfolio/build.mjs` from the repository root. Open `dist/combined/blog.html` to review the result. The build generates both language archives, the latest three articles on each homepage, individual article pages, language links and `dist/combined/sitemap.xml`. A post with no translation links to the other language’s archive. Keep unfinished drafts outside the posts folder. Every matching file is included immediately.
+Run `node portfolio/build.mjs` from the repository root. Open `dist/blog.html` to review the result. The build generates both language archives, the latest three articles on each homepage, individual article pages, language links and `dist/sitemap.xml`. A post with no translation links to the other language’s archive. Keep unfinished drafts outside the posts folder. Every matching file is included immediately.
 
-Edit the source pages in `portfolio/en/` and `portfolio/it/`. Their first two lines are the title and meta description, followed by the main HTML. The stylesheet is `dist/combined/combined.css`. Generated HTML is overwritten on each build. Removing a post source removes its generated page on the next build.
+Edit the source pages in `portfolio/en/` and `portfolio/it/`. Their first two lines are the title and meta description, followed by the main HTML. The stylesheet is `dist/assets/portfolio.css`. Generated HTML is overwritten on each build. Removing a post source removes its generated page on the next build.
 
-The default public base is `https://shner-elmo.github.io/zalman-portfolio/combined/`. Preserve the sibling assets, Orbit scripts, Atlas illustrations, and résumé PDF when deploying. For a different public URL, set `SITE_URL` to the complete HTTPS base ending in a slash when building. After deploying, submit the resulting sitemap URL in Google Search Console.
+The default public base is `https://shner-elmo.github.io/zalman-portfolio/`. Deploy the contents of `dist/` as the site root. For a different public URL, set `SITE_URL` to the complete HTTPS base ending in a slash when building. After deploying, submit the resulting sitemap URL in Google Search Console.

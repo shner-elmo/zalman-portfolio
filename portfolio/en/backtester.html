@@ -7,7 +7,7 @@ Rust and Arrow market-data processing benchmark and project source.
 <h1>Replaying US equity data in Rust</h1>
 <p>I built backtester-rs to replay historical prices in order while keeping memory bounded. Its cold NVMe scan read 1.835 billion bars in 79–83 seconds with strategy logic disabled.</p>
 </div>
-<img class="widechart" src="../assets/projects/backtester.webp" alt="AAPL data in the project’s chart explorer" width="1450" height="816">
+<img class="widechart" src="assets/projects/backtester.webp" alt="AAPL data in the project’s chart explorer" width="1450" height="816">
 <div class="articletext">
 <h2>Where the time goes</h2>
 <p>Decoding data is only useful if the strategy receives bars in order. I read only the columns the simulation needs and filtered symbols before loading the data. I overlapped reads and decoding on background threads, used bounded channels to limit memory, and represented tickers with integer IDs.</p>
