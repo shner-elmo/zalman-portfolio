@@ -45,13 +45,9 @@ for(const lang of languages){
   const archive = t('All articles','Tutti gli articoli')
   const cards = posts[lang].map(p=>`<a class="post-link" href="${p.name}">
 ${p.stamp} <div><h3>${p.title}</h3> <p>${p.summary}</p></div><span>↗</span></a>`)
-  const home = `<section class="section journal" id="blog">
-<div class="sechead"><h2>Blog</h2><a href="blog.html">${archive} ↗</a></div>
-${cards.slice(0,3).join('\n')}
-</section>`
   for(const file of readdirSync(lang).filter(f=>f.endsWith('.html'))){
     const [title,description,...body] = read(lang+'/'+file).split('\n')
-    pages.set(folder(lang)+file,{title,description,main:body.join('\n').replace('<!-- blog -->',()=>home)})
+    pages.set(folder(lang)+file,{title,description,main:body.join('\n')})
   }
   const intro=t('Notes on building APIs, data pipelines and Shopify integrations.','Appunti sullo sviluppo di API, pipeline di dati e integrazioni Shopify.')
   pages.set(folder(lang)+'blog.html',{title:'Blog | Zalman Elmaleh',description:intro,
