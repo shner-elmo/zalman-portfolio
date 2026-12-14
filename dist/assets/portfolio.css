@@ -196,6 +196,7 @@ img{display:block;width:100%;height:auto;margin-bottom:18px;border-radius:12px}
 }
 
 header nav{gap:clamp(15px,2vw,38px)}
+.resume h3 a{text-decoration:underline;text-underline-offset:.15em}
 .languages{gap:0;background:#10121e;border:var(--line);border-radius:30px;padding:3px}
 .languages a{font:13px Plex,monospace;padding:7px 11px;border-radius:20px}
 .languages [aria-current]{background:var(--accent);color:#070810}

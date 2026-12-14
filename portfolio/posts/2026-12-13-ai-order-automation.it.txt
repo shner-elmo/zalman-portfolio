@@ -1,0 +1,18 @@
+Dove usare l’IA nella gestione degli ordini Shopify
+Un cliente scrive «Potete consegnarmi i surgelati entro venerdì? Il resto può aspettare». Ecco come dividerei il lavoro tra assistente IA, software di spedizione e personale del negozio.
+
+Sembra una domanda sui tempi di consegna. Il cliente suggerisce anche di dividere l’ordine. Sono due decisioni diverse. Ha indicato una scadenza per parte della spesa, ma non ha accettato di pagare una seconda spedizione.
+
+## Dare all’assistente un compito preciso
+
+Chiederei al modello di individuare la scadenza, i prodotti interessati e l’eventuale autorizzazione a modificare l’ordine. In questo caso il campo dell’autorizzazione rimane vuoto. Se il messaggio arriva di venerdì, l’assistente dovrebbe chiedere a quale venerdì si riferisce il cliente.
+
+## Lasciare i calcoli al negozio
+
+Dopo aver verificato l’identità del cliente, il sistema può recuperare l’ordine. Il catalogo indica quali articoli sono surgelati. Il software di imballaggio può quindi confrontare due scenari a parità di destinazione e tariffe. Nel primo si consegna tutto entro venerdì. Nel secondo si spediscono prima i surgelati e poi gli altri prodotti.
+
+Anche se per il secondo invio si usa un servizio più economico, dividere l’ordine può costare di più. Ogni collo ha una tariffa base. Il preventivo dovrebbe mostrare entrambi i totali e segnalare le date che il corriere non può garantire.
+
+## Verificare la decisione prima di automatizzarla
+
+All’inizio farei controllare le risposte proposte al personale di assistenza. Una prova utile consiste nel sostituire «il resto può aspettare» con «solo se il prezzo resta uguale». Se la spedizione separata costa di più, l’assistente dovrebbe spiegare la differenza e lasciare invariato l’ordine. È una verifica semplice e un errore avrebbe un costo concreto.

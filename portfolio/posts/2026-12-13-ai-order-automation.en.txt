@@ -1,0 +1,18 @@
+Where AI fits in a Shopify order workflow
+A customer writes, “Can you get the frozen items here by Friday? The rest can wait.” Here’s how I’d split that request between an AI assistant, shipping software and a person.
+
+The message sounds like a delivery question. It also suggests splitting an order. Those are two different decisions. The customer has given a deadline for part of the basket, but hasn’t agreed to pay for a second shipment.
+
+## Give the assistant a narrow job
+
+I’d ask the model to pull out the deadline, the products it applies to and any permission to change the order. In this example the permission field stays empty. If the message arrives on a Friday, the assistant should ask which Friday the customer means.
+
+## Let the store calculate the options
+
+Once the customer is authenticated, the integration can look up the order. The catalog tells us which items are frozen. A packing calculator can then price two scenarios using the same destination and carrier rates. First, ship everything together by Friday. Second, send the frozen items first and the rest later.
+
+A split can cost more even when the second shipment travels by a cheaper service. Each parcel has its own base rate. The quote should show both totals and flag any delivery dates the carrier can’t guarantee.
+
+## Test the decision before automating it
+
+I’d start by having support staff review the proposed replies. One useful test is to change “the rest can wait” to “only if it costs the same.” If the split costs more, the assistant should explain the difference and leave the order alone. That’s a small test with a clear pass condition and a real cost when it fails.
