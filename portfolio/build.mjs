@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)))
 const out = '../dist/'
-const base = new URL(process.env.SITE_URL || 'https://shner-elmo.github.io/zalman-portfolio/')
+const base = new URL(process.env.SITE_URL || 'https://zalman.elmaleh.it/')
 assert(base.protocol === 'https:' && base.href.endsWith('/') && !base.search && !base.hash && !base.username && !base.password && !base.href.includes('&'))
 const token = process.env.CF_BEACON_TOKEN
 assert(!token || /^[a-f0-9]{32}$/i.test(token), 'Invalid Cloudflare Web Analytics token')
