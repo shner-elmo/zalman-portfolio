@@ -57,10 +57,3 @@ function render() {
   context.restore()
 }
 render()
-
-const clock = new Intl.DateTimeFormat('en-US',{hour:'2-digit',minute:'2-digit',timeZone:'America/New_York'})
-function updateTime() {
-  document.querySelector('time').textContent = clock.format(new Date())
-}
-updateTime()
-setInterval(updateTime,15000)
