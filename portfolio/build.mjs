@@ -132,8 +132,11 @@ ${brand}
 </nav>
 </div></header>
 ${main}
-<footer>
-${brand}
+<footer id="footer">
+<a class="brand" href="index.html">
+<svg aria-hidden="true" width="42" height="38" viewBox="0 0 42 38" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round">
+<path d="M2 9h17L3 29h17M40 9H26v20h14M26 19h12"/>
+</svg>Zalman Elmaleh</a>
 <span>New York, NY</span>
 <nav aria-label="${it?'Link professionali':'Professional links'}">
 <a href="https://github.com/shner-elmo">GitHub</a>
